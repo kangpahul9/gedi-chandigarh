@@ -16,11 +16,17 @@ Assets made by others:
     "Mahindra - Thar Roxx" by ansari_studios: https://sketchfab.com/3d-models/none-f85210fe98774b7fab1199d8ee151ead
     "2022 Mahindra Scorpio-N" by BHP3D: https://sketchfab.com/3d-models/none-538b10f2860f44e694dc3e9d3e223bf8
     "2021 Land Rover Defender 110" by David_Holiday: https://sketchfab.com/3d-models/none-26f042fcf1594890a529bfb41f0fae0d
-    "Mercedes- Benz G- Wagon" by aaravkansara08: https://sketchfab.com/3d-models/none-5fb027b486884f988577096d81fb07f8
     "royal enfield" by rohitart3d: https://sketchfab.com/3d-models/none-2d17cbb6c8be4d4ca0d0ba5f115ff364
     "swaraj 855 tractor" by Mrxxx: https://sketchfab.com/3d-models/none-2c50f17e2d4d498a9334396197ec358c
     "BMW+X5 Chassis" by CloudHubOmniTeam: https://sketchfab.com/3d-models/none-8dd4098deb8f4e55afde5d986c19797e
     "Mersedes-Benz E-class w212" by Black Snow: https://sketchfab.com/3d-models/none-820387a848a8449eb6565ff35e74388a
+    "2022 Toyota Hilux" by BHP3D: https://sketchfab.com/3d-models/2022-toyota-hilux-82bd37c5065040098fb0b86e07fcb959
+    "Ford F150 Raptor" by David_Holiday: https://sketchfab.com/3d-models/ford-f150-raptor-c640e4e7c68545e09a9348494c2c13a1
+    "2021 Dodge Ram 1500 TRX" by SRUSH651 (THE-OFFICIAL-SRUSH651): https://sketchfab.com/3d-models/2021-dodge-ram-1500-trx-c3b9b485f705429bad398f6e7ff84cf8
+    "Jeep Grand Cherokee Trackhawk" by David_Holiday: https://sketchfab.com/3d-models/jeep-grand-cherokee-trackhawk-f8024595e11c48119877c9c7cc554abc
+    "Jeep Compass 2022 Lowpoly" by Davidson (Davidson741): https://sketchfab.com/3d-models/jeep-compass-2022-lowpoly-e4087350c4d84d8391de09b405c96488
+    "Willy Jeep" by AnilG (AnilkumarG): https://sketchfab.com/3d-models/willy-jeep-b635f6d5a7a045cf9bae3cc71952cd23
+    "Mersedes-Benz G63 AMG" by Black Snow: https://sketchfab.com/3d-models/mersedes-benz-g63-amg-e5e2a1d2238048a1a494b3df983c16bb
     "Basic Old Hindustan Ambassador Car (Only Body)" by Khetwal: https://sketchfab.com/3d-models/none-152b7f4c8ab04c65abe01b539d78d710
     "Red motorcycle" by Chenzoss: https://sketchfab.com/3d-models/none-94cbc0051ad6490b94a99ad4e047a9eb
 - XUV model: "2022 Mahindra XUV700" by DogeAvalon2006 (amirbuilds2000), Sketchfab Free Standard licence: https://sketchfab.com/3d-models/2022-mahindra-xuv700-27ca02ad7d4f49e9832e27325a4621b7. Changed in the same ways.

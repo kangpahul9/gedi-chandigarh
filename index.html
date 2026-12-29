@@ -56,6 +56,8 @@ dl{display:grid;grid-template-columns:auto 1fr;gap:2px 14px;margin-top:14px;font
 @media(pointer:coarse){#mt{top:15%}#mt b{font-size:clamp(28px,6vw,46px)}#mt small{font-size:14px}#tr{text-shadow:0 1px 3px #000,0 0 8px rgba(0,0,0,.7)}}
 #sub b i{font-style:normal;font-size:.72em;padding:.15em .5em;margin-right:.35em;border-radius:9px;background:#2f9e5a;color:#fff;vertical-align:.12em}
 #ch{font:inherit;font-size:16px;padding:.5em .8em;border-radius:10px;border:2px solid currentColor;background:#fff;color:#2b1a12;width:10.5em;min-height:44px}#cl{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}#cl[hidden]{display:none}#cl button{min-height:44px;font-weight:500}#cl b{letter-spacing:.04em;margin-right:.35em}
+#bnk{font-weight:700;font-size:16px;color:#9fe6b4;text-shadow:0 1px 3px #000}.wal{display:block;font-size:15px;font-weight:600;opacity:.8;margin-top:2px}
+@media (pointer:coarse){#bnk{font-size:12px;line-height:14px}#rep{font-size:13px;line-height:15px}#clock{line-height:15px}#money{line-height:1}#stars{height:17px;line-height:17px}}
 </style></head><body>
 <canvas id="c" aria-label="3D game view"></canvas>
 <div class="hud"><div id="x"></div><div id="tl"><div id="obj"></div><div id="timer"></div><div id="fps"></div></div><div id="tr"><div id="money"></div><div id="stars"></div><div id="clock"></div></div>
@@ -73,5 +75,5 @@ dl{display:grid;grid-template-columns:auto 1fr;gap:2px 14px;margin-top:14px;font
 <div id="wheel" class="ov"><div id="wl"></div><button id="wx" style="position:fixed;right:20px;top:20px">Close</button></div>
 <div id="mapw" class="ov"><div><canvas id="map"></canvas><button id="mx">Close map</button></div></div>
 <script type="module">import * as THREE from './lib/three.module.min.js';import{CSM}from'./lib/CSM.js';window.THREE=THREE;window.CSM=CSM;
-for(const f of['core','sky','post','mats','people','world','veh_cars','veh_misc','veh_more','cabin','veh_glb','shops','street','landmarks','land_more','animals','weapons_art','fx','city','veg','audio','story','vehicle','game','bai','hits','rites'])await new Promise(r=>{const s=document.createElement('script');s.src='js/'+f+'.js';s.onload=r;s.onerror=()=>{console.warn('missing '+f);r()};document.body.append(s)});</script>
+for(const f of['core','sky','post','mats','people','world','veh_cars','veh_misc','veh_more','cabin','veh_glb','shops','street','landmarks','land_more','animals','weapons_art','fx','city','estate','veg','audio','story','vehicle','game','bai','hits','rites','life'])await new Promise(r=>{const s=document.createElement('script');s.src='js/'+f+'.js';s.onload=r;s.onerror=()=>{console.warn('missing '+f);r()};document.body.append(s)});</script>
 <script>if('serviceWorker'in navigator&&isSecureContext)navigator.serviceWorker.register('sw.js').catch(()=>{})</script></body></html>
