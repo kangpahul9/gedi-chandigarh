@@ -1,0 +1,35 @@
+GEDI: CHANDIGARH - CREDITS
+
+Story, city, buildings, shops, the hatchback, auto, e-rickshaw, scooty, truck and bus, weapons, animals, sounds, radio music and game code were made for this game.
+Vehicle names, shop names, party posters and characters are invented. The landmarks are our own simplified versions of places in Chandigarh.
+
+Assets made by others:
+- Ground, brick, plaster, concrete and bark textures, two barrels and the brass pot: Poly Haven (polyhaven.com), CC0 public domain.
+- People (base models, textures and walking animations): Microsoft Rocketbox Avatar Library, MIT License, copyright Microsoft Corporation. Clothes, turbans, dupattas and colours were changed for this game, and printed marks on two garments were removed.
+- Turban shape and folds: taken from Kang's own BidWars11 player model (made with Meshy AI), recoloured for each person.
+- Trees, leaves and grass textures: ez-tree by Daniel Greenheck, MIT License.
+- Vehicle models from Sketchfab, all under Creative Commons Attribution 4.0 (creativecommons.org/licenses/by/4.0). Changed for this game: simplified, recoloured, badges and lettering removed, original cabins removed and replaced with ours, wheels separated, renamed:
+    "2019 Toyota Fortuner" by David_Holiday: https://sketchfab.com/3d-models/2019-toyota-fortuner-e5956757c58146d2a00921aa17b7750f
+    "2022 Land Rover Range Rover" by tonielpro520: https://sketchfab.com/3d-models/2022-land-rover-range-rover-fa4d79a5875e4733a71101e28a30e2e3
+    "Scorpio S11" by DriffterKJAY: https://sketchfab.com/3d-models/scorpio-s11-9686da0008344ebb8e963a10e6c69085
+    "THAR 4X4" by MB_Mahesh: https://sketchfab.com/3d-models/none-66ee970b18014c98a1750064b65657b0
+    "Mahindra - Thar Roxx" by ansari_studios: https://sketchfab.com/3d-models/none-f85210fe98774b7fab1199d8ee151ead
+    "2022 Mahindra Scorpio-N" by BHP3D: https://sketchfab.com/3d-models/none-538b10f2860f44e694dc3e9d3e223bf8
+    "2021 Land Rover Defender 110" by David_Holiday: https://sketchfab.com/3d-models/none-26f042fcf1594890a529bfb41f0fae0d
+    "Mercedes- Benz G- Wagon" by aaravkansara08: https://sketchfab.com/3d-models/none-5fb027b486884f988577096d81fb07f8
+    "royal enfield" by rohitart3d: https://sketchfab.com/3d-models/none-2d17cbb6c8be4d4ca0d0ba5f115ff364
+    "swaraj 855 tractor" by Mrxxx: https://sketchfab.com/3d-models/none-2c50f17e2d4d498a9334396197ec358c
+    "BMW+X5 Chassis" by CloudHubOmniTeam: https://sketchfab.com/3d-models/none-8dd4098deb8f4e55afde5d986c19797e
+    "Mersedes-Benz E-class w212" by Black Snow: https://sketchfab.com/3d-models/none-820387a848a8449eb6565ff35e74388a
+    "Basic Old Hindustan Ambassador Car (Only Body)" by Khetwal: https://sketchfab.com/3d-models/none-152b7f4c8ab04c65abe01b539d78d710
+    "Red motorcycle" by Chenzoss: https://sketchfab.com/3d-models/none-94cbc0051ad6490b94a99ad4e047a9eb
+- XUV model: "2022 Mahindra XUV700" by DogeAvalon2006 (amirbuilds2000), Sketchfab Free Standard licence: https://sketchfab.com/3d-models/2022-mahindra-xuv700-27ca02ad7d4f49e9832e27325a4621b7. Changed in the same ways.
+- 3D engine: three.js r180, MIT License (lib/three-LICENSE.txt).
+- Font: Baloo Paaji 2 by Ek Type, SIL Open Font License 1.1 (assets/font/OFL.txt).
+
+MIT License (applies to the Rocketbox, ez-tree and three.js parts, each under its own copyright holder):
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+- Street prop models from Sketchfab, all under Creative Commons Attribution 4.0. Changed for this game: simplified, recoloured, lettering removed.
+    "Monobloc Plastic Garden Chair" by Kuutti Siitonen: https://sketchfab.com/3d-models/monobloc-plastic-garden-chair-68089dce5fa1461981d690f1cfd657fa
+    "Overhead Water tank" by Nodeaxis Interactive: https://sketchfab.com/3d-models/overhead-water-tank-1745c92e50b441c6bf6588e11cdba538
+    "Delhi Police Security Barricade 3D Model" by Titavox: https://sketchfab.com/3d-models/delhi-police-security-barricade-3d-model-f17ecc171f3441ceb0e9effd90f31c1f
