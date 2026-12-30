@@ -1,0 +1,8 @@
+{
+  "name": "gedi-stats",
+  "private": true,
+  "description": "Anonymous play counts for Gedi: Chandigarh",
+  "scripts": { "deploy": "wrangler deploy" },
+  "devDependencies": { "wrangler": "^4.0.0" },
+  "cloudflare": { "bindings": { "ADMIN_KEY": { "description": "A long password of your own. You type it on the stats page to open it." } } }
+}

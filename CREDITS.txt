@@ -31,6 +31,7 @@ Assets made by others:
     "Basic Old Hindustan Ambassador Car (Only Body)" by Khetwal: https://sketchfab.com/3d-models/none-152b7f4c8ab04c65abe01b539d78d710
     "Red motorcycle" by Chenzoss: https://sketchfab.com/3d-models/none-94cbc0051ad6490b94a99ad4e047a9eb
 - Sports cars (Shikra GT and Nagni Spider): both bodies come from "Car Concept" by Eric Chadwick, Khronos Group glTF Sample Assets, Creative Commons Attribution 4.0 (https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept), itself based on a CC0 public domain model by Unity Fan. Changed for this game: reshaped, simplified, recoloured, Khronos logos, plates, wheels and centre driving seat removed, our own right-hand-drive cockpit, wheels, wing and exhausts added.
+- Shoes (Udaan Runner, Sector 17s, Baaz High, Raees Gold): all made from "Materials Variants Shoe", (c) 2021 Shopify, Khronos Group glTF Sample Assets, Creative Commons Attribution 4.0 (https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/MaterialsVariantsShoe). Changed for this game: simplified, recoloured, lettering removed, high-top collar added.
 - XUV model: "2022 Mahindra XUV700" by DogeAvalon2006 (amirbuilds2000), Sketchfab Free Standard licence: https://sketchfab.com/3d-models/2022-mahindra-xuv700-27ca02ad7d4f49e9832e27325a4621b7. Changed in the same ways.
 - 3D engine: three.js r180, MIT License (lib/three-LICENSE.txt).
 - Font: Baloo Paaji 2 by Ek Type, SIL Open Font License 1.1 (assets/font/OFL.txt).

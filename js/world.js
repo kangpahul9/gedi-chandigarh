@@ -8,7 +8,7 @@ function pushOut(p, r, y = 0, tall = 1.5) { // push a circle standing at height 
   let hit = null; for (let gx = -1; gx < 2; gx++) for (let gz = -1; gz < 2; gz++) {
     if ((gx || gz) && Math.floor((p.x + gx * r) / HC) == Math.floor(p.x / HC) && Math.floor((p.z + gz * r) / HC) == Math.floor(p.z / HC)) continue;
     for (const o of near(p.x + gx * r, p.z + gz * r)) {
-      if (o.h <= y + .3 || (o.y0 || 0) >= y + tall || o.off) continue; let nx, nz, d;
+      if (o.h <= y + .3 || (o.y0 || 0) >= y + tall || o.off || o.car && tall != 1.4) continue; let nx, nz, d;
       if (o.r) { nx = p.x - o.x; nz = p.z - o.z; const l = hyp(nx, nz) || .01; d = r + o.r - l; nx /= l; nz /= l } else { const qx = clamp(p.x, o.x0, o.x1), qz = clamp(p.z, o.z0, o.z1); nx = p.x - qx; nz = p.z - qz; const l = hyp(nx, nz); if (l > 1e-4) { d = r - l; nx /= l; nz /= l } else { const e = [[p.x - o.x0, -1, 0], [o.x1 - p.x, 1, 0], [p.z - o.z0, 0, -1], [o.z1 - p.z, 0, 1]].sort((a, b) => a[0] - b[0])[0]; d = e[0] + r; nx = e[1]; nz = e[2] } }
       if (d > 0) { p.x += nx * d; p.z += nz * d; hit = { nx, nz, d, o } }
     }
