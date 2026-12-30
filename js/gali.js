@@ -121,7 +121,7 @@ let mohallaKit; const mohalla = (() => {
   return (cx, cz, ch, dt, id) => {
     signs(); const f = new Frame(ch, cx, cz, 0, 1, 0, dt), key = Object.keys(GALI).indexOf(String(id)), shop = i => sr() < .5 ? SHOPS[Math.floor(sr(SHOPS.length))] : 0;
     // the ordinary big houses keep the outer ring, with the middle plot on each side left for the lane
-    let i = 0; for (const [nx, nz] of [[0, 1], [0, -1], [1, 0], [-1, 0]]) for (let a = -45; a <= 45; a += 15) { if (!a || nx && Math.abs(a) > 31) continue; kothi(new Frame(ch, cx + nx * 57 + nz * a, cz + nz * 57 - nx * a, nx, nz, 0, dt), 0) }
+    let i = 0; for (const [nx, nz] of [[0, 1], [0, -1], [1, 0], [-1, 0]]) for (let a = -45; a <= 45; a += 15) { if (!a || nx && Math.abs(a) > 31) continue; kothi(new Frame(ch, cx + nx * 57 + nz * a, cz + nz * 57 - nx * a, nx, nz, 0, dt), 0, !nx && Math.abs(a) > 40 ? 12 : 0) }
     f.slab('pave', -36, 0, -36, 36, .03, 36, 0xa89e90, 16); // lane floors
     const G = (x0, z0, x1, z1) => { f.slab('pave', x0, 0, z0, x1, .05, z1, 0xb9afa0, 16) }; G(-LW, -61, LW, 61); G(-61, -LW, 61, LW); for (const s of [-1, 1]) { G(-33.5, s * 23 - LW, 33.5, s * 23 + LW); G(s * 32 - LW, -23, s * 32 + LW, 23) } G(-5.2, -5.2, 5.2, 5.2); for (const s of [-1, 1]) for (const [n, e] of [[0, 1], [0, -1], [1, 0], [-1, 0]]) { const g = new Frame(ch, cx + n * 57, cz + e * 57, n, e, 0, dt); g.slab('pave', -7, 0, -5, 7, .05, 4, 0xb9afa0, 16) }
     // four blocks of two rows back to back, facing the cross lane and the outer lane
