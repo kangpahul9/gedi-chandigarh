@@ -1,7 +1,7 @@
 // Hairstyles from the salon. Every cut is grown lock by lock on Sher's own head shape, over the fade that is already in his skin, with a live mirror while you choose.
 B.cut = B.cut || 'own'; B.dye = B.dye ?? 'kaala';
 const CUTS = {
-  own: ['Jeeta\'s own cut', 'Short on top, brushed forward', 0], zero: ['Razor zero', 'Machine number zero, all over', 100], fauji: ['Fauji cut', 'Short and even, army style', 150], part: ['Side part', 'Office on Monday, wedding on Sunday', 250], slick: ['Slick back', 'Combed straight back with gel', 350], quiff: ['Quiff', 'High at the front, tight at the sides', 450],
+  own: ['Sher\'s own cut', 'Short on top, brushed forward', 0], zero: ['Razor zero', 'Machine number zero, all over', 100], fauji: ['Fauji cut', 'Short and even, army style', 150], part: ['Side part', 'Office on Monday, wedding on Sunday', 250], slick: ['Slick back', 'Combed straight back with gel', 350], quiff: ['Quiff', 'High at the front, tight at the sides', 450],
   spikes: ['Spikes', '2005 is back', 300], faux: ['Faux hawk', 'A ridge down the middle', 400], curls: ['Curly top', 'Loose curls over a fade', 600], curtains: ['Middle part', 'Falls to both sides of the face', 500], long: ['Long open hair', 'Down to the shoulders', 1200], joora: ['Joora', 'Long hair tied up at the crown', 900]
 };
 const HDYE = { kaala: ['Natural black', 0x2a2320, 0], brown: ['Dark brown', 0x5e3b26, 300], mehndi: ['Mehndi', 0x8f3a1a, 200], wine: ['Burgundy', 0x701c30, 500], honey: ['Honey highlights', 0xcbaa74, 900], ash: ['Ash grey', 0xa3a5a8, 900], platinum: ['Platinum', 0xf0dfbc, 1500], neela: ['Midnight blue', 0x24489c, 700] };
