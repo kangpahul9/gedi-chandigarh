@@ -21,7 +21,7 @@ if (TOUCH) TIERS = {
   low: TIERS.low,
   medium: { dpr: 1.5, px: 1.1e6, shadow: 1024, cascades: 1, far: 70, ao: 1, vol: 0, ssr: 0, bloom: 1, blur: 0, msaa: 0, grass: 3500, peds: 14, cars: 13, lights: 3, mirror: 0, pom: 0, detail: 135, cloud: 1 },
   high: { dpr: 2, px: 1.6e6, shadow: 1536, cascades: 2, far: 110, ao: 1, vol: 1, ssr: 0, bloom: 1, blur: 0, msaa: 2, grass: 6500, peds: 17, cars: 15, lights: 4, mirror: 0, pom: 0, detail: 145, cloud: 1 },
-  ultra: { dpr: 2.5, px: 2.3e6, shadow: 2048, cascades: 2, far: 140, ao: 1, vol: 1, ssr: 1, bloom: 1, blur: 1, msaa: 2, grass: 9000, peds: 20, cars: 17, lights: 4, mirror: 1, pom: 0, detail: 155, cloud: 1 }
+  ultra: { dpr: 2.25, px: 1.85e6, shadow: 2048, cascades: 2, far: 125, ao: 1, vol: 1, ssr: 0, bloom: 1, blur: 0, msaa: 2, grass: 8000, peds: 18, cars: 16, lights: 4, mirror: 0, pom: 0, detail: 155, cloud: 1 }
 };
 let tier = TOUCH ? 'low' : 'high'; try { tier = localStorage.getItem('gedi-tier') || tier } catch (e) { } if (window.__TIER) tier = window.__TIER;
 // if the phone closed the page last time (nothing said goodbye), start one level lower instead of crashing again
