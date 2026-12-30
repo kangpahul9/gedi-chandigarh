@@ -6,7 +6,7 @@ const Snd = {
     this.mu = c.createGain(); this.mu.gain.value = 0; this.mu.connect(this.m); const n = this.nb = c.createBuffer(1, c.sampleRate, c.sampleRate), d = n.getChannelData(0); for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1;
     this.eg = c.createGain(); this.eg.gain.value = 0; this.ef = c.createBiquadFilter(); this.ef.type = 'lowpass'; this.ef.frequency.value = 300; this.eo = [1, 1.51, .5].map((r, i) => { const o = c.createOscillator(); o.type = i == 1 ? 'square' : 'sawtooth'; o.connect(this.ef); o.start(); o.r = r; return o }); this.ef.connect(this.eg); this.eg.connect(this.m);
     this.sg = c.createGain(); this.sg.gain.value = 0; this.so = c.createOscillator(); this.so.type = 'triangle'; this.so.connect(this.sg); this.sg.connect(this.m); this.so.start();
-    this.au = new Audio; this.au.onended = () => this.play(this.fi + 1); this.nx = 0; this.bt = 0; setInterval(() => this.seq(), 60);
+    this.au = new Audio; this.au.onended = () => this.skip(1); this.nx = 0; this.bt = 0; setInterval(() => this.seq(), 60);
   },
   tone(f, t, len, ty, v, out, f1) { const c = this.c, o = c.createOscillator(), g = c.createGain(); o.type = ty; o.frequency.setValueAtTime(f, t); if (f1) o.frequency.exponentialRampToValueAtTime(f1, t + len); g.gain.setValueAtTime(v, t); g.gain.exponentialRampToValueAtTime(.001, t + len); o.connect(g); g.connect(out || this.m); o.start(t); o.stop(t + len + .02) },
   noise(t, len, v, f, q, out) { const c = this.c, s = c.createBufferSource(), b = c.createBiquadFilter(), g = c.createGain(); s.buffer = this.nb; b.type = 'bandpass'; b.frequency.value = f; b.Q.value = q || 1; g.gain.setValueAtTime(v, t); g.gain.exponentialRampToValueAtTime(.001, t + len); s.connect(b); b.connect(g); g.connect(out || this.m); s.start(t, Math.random() * .5); s.stop(t + len) },
@@ -28,6 +28,7 @@ const Snd = {
   siren(d) { if (!this.c) return; const t = this.c.currentTime; this.so.frequency.setTargetAtTime(650 + 330 * Math.sin(t * 5), t, .03); this.sg.gain.setTargetAtTime(d < 130 ? .1 * (1 - d / 130) : 0, t, .15) },
   vol(on) { if (!this.c) return; this.mu.gain.setTargetAtTime(on ? .55 : 0, this.c.currentTime, .15); if (this.st == 3 && this.files.length) { if (on && this.au.paused) this.au.play().catch(() => { }); if (!on) this.au.pause() } else if (!this.au.paused) this.au.pause() },
   next() { this.st = (this.st + 1) % 4; if (this.st == 3 && this.files.length) this.play(this.fi) },
+  skip(d) { const n = this.files.length; if (!n) return; if (this.st != 3) { this.st = 3; d = 0 } this.play((this.fi + d + n) % n); toast('♪ ' + this.files[this.fi].n.replace(/\.[^.]+$/, '')) },
   play(i) { if (!this.files.length) return; this.fi = i % this.files.length; this.au.src = this.files[this.fi].url; this.au.volume = .7; if (this.st == 3) this.au.play().catch(() => { }) },
   seq() { // swung eight-step dhol groove with a plucked tumbi riff, scheduled a little ahead
     const c = this.c; if (c.currentTime > this.nx + .5) this.nx = c.currentTime + .05; if (this.st != 1 && this.st != 2) return; const slow = this.st == 2, sd = slow ? .2 : .155, O = this.mu;
