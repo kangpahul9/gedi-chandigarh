@@ -5,6 +5,7 @@ Vehicle names, shop names, party posters and characters are invented. The landma
 
 Assets made by others:
 - Ground, brick, plaster, concrete and bark textures, two barrels and the brass pot: Poly Haven (polyhaven.com), CC0 public domain.
+- Lead character (Jeeta): face, hair and beard from photos of Sher Singh Brar, taken for this game. Not to be reused outside it.
 - People (base models, textures and walking animations): Microsoft Rocketbox Avatar Library, MIT License, copyright Microsoft Corporation. Clothes, turbans, dupattas and colours were changed for this game, and printed marks on two garments were removed.
 - Turban shape and folds: taken from Kang's own BidWars11 player model (made with Meshy AI), recoloured for each person.
 - Trees, leaves and grass textures: ez-tree by Daniel Greenheck, MIT License.
