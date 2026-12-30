@@ -184,7 +184,7 @@ var LAND = {}, initLandmarks;
     door: [256, 512, (c, w, h) => { c.fillStyle = '#5b341b'; c.fillRect(0, 0, w, h); for (let i = 0; i < 90; i++) { c.fillStyle = `rgba(30,12,4,${sr(.25)})`; c.fillRect(sr(w), 0, sr(1, 4), h) } for (const X of [0, w / 2]) for (let j = 0; j < 4; j++) { const x = X + 14, y = 18 + j * 122, W = w / 2 - 28; c.strokeStyle = '#2f180b'; c.lineWidth = 6; c.strokeRect(x, y, W, 104); c.fillStyle = '#7a4a28'; c.fillRect(x + 8, y + 8, W - 16, 88); flower(c, x + W / 2, y + 52, 34, 8, '#8d5a32', '#4a2810') } c.fillStyle = '#d9a83a'; for (let j = 0; j < 9; j++)for (const x of [6, w / 2 - 6, w / 2 + 6, w - 6]) { c.beginPath(); c.arc(x, 30 + j * 56, 4, 0, TAU); c.fill() } c.fillStyle = '#1a0c05'; c.fillRect(w / 2 - 1, 0, 2, h) }],
     figA: [128, 128, (c, w, h) => { c.fillStyle = '#e9dcc0'; c.fillRect(0, 0, w, h); c.fillStyle = '#1b1c20'; for (const x of [40, 88]) { c.beginPath(); c.ellipse(x, 52, 13, 9, 0, 0, TAU); c.fill() } c.fillStyle = '#b3261e'; c.beginPath(); c.arc(64, 84, 18, 0, PI); c.fill(); c.fillStyle = '#8a5a34'; c.fillRect(60, 54, 8, 22) }]
   };
-  const SC = tier == 'low' ? .5 : 1;
+  const SC = LITE ? .5 : 1;
   // shelf packer: tries full size first, then shrinks everything a little until it fits
   const pack = (L, W, y0, y1, uv, key) => {
     L.sort((a, b) => b[1][1] - a[1][1]); for (let q = 1; q > .3; q -= .03) {

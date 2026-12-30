@@ -212,7 +212,7 @@ function sheet(list, W, H, map, S) { // returns the canvas; map gets [u0,v0,u1,v
   return cv
 }
 function initShops() {
-  const lo = tier == 'low', S = lo ? .5 : 1, tex = (cv, an) => { const t = new T.CanvasTexture(cv); t.colorSpace = T.SRGBColorSpace; t.wrapS = t.wrapT = T.RepeatWrapping; t.anisotropy = an; return t }, an = lo ? 2 : 8;
+  const lo = LITE, S = lo ? .5 : 1, tex = (cv, an) => { const t = new T.CanvasTexture(cv); t.colorSpace = T.SRGBColorSpace; t.wrapS = t.wrapT = T.RepeatWrapping; t.anisotropy = an; return t }, an = lo ? 2 : 8;
   const g = sheet(GOODS, 2048, 2048, GU, S), s = sheet(SIGNS(), 4096, 2048, SU, S);
   // night picture of the signs: painted boards are lit from above by a bulb, printed ones glow from inside, tube letters shine on their own
   const e = document.createElement('canvas'); e.width = 2048 * S; e.height = 1024 * S; const c = e.getContext('2d'); c.scale(S / 2, S / 2); c.drawImage(s, 0, 0, 4096, 2048); c.globalCompositeOperation = 'multiply';
