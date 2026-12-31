@@ -1,4 +1,4 @@
-// Anonymous play counts for Gedi: Chandigarh. A visitor is one browser. No names and no IP addresses are stored.
+// Anonymous play counts for PB Life. A visitor is one browser. No names and no IP addresses are stored.
 const KIND = /^[a-z]{2,12}$/;
 const OK = [/^https:\/\/gedi\.kangpos\.com$/, /^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/];
 let made = 0;
